@@ -15,7 +15,7 @@ export const projects: Project[] = [
     tech: ["Python", "PyTorch", "OpenCV", "AWS Rekognition", "FastAPI"],
     gradient: "from-violet-500/20 to-purple-600/20",
     icon: "Smile",
-    github: "https://github.com/sumukhramagiri/facenemotion",
+    github: "https://github.com/sumukhSR3/facenemotion",
   },
   {
     title: "AI Mental Health",
@@ -24,7 +24,7 @@ export const projects: Project[] = [
     tech: ["Python", "LangChain", "FAISS", "FastAPI", "Streamlit"],
     gradient: "from-blue-500/20 to-cyan-600/20",
     icon: "Brain",
-    github: "https://github.com/sumukhramagiri/ai_mentalhealth",
+    github: "https://github.com/sumukhSR3/ai_mentalhealth",
   },
   {
     title: "Motion Sensor ML",
@@ -33,25 +33,25 @@ export const projects: Project[] = [
     tech: ["Python", "TensorFlow", "Raspberry Pi", "MQTT", "Docker"],
     gradient: "from-emerald-500/20 to-teal-600/20",
     icon: "Activity",
-    github: "https://github.com/sumukhramagiri/motion_sensor",
+    github: "https://github.com/sumukhSR3/motion_sensor",
   },
   {
-    title: "Life Expectancy Analytics",
+    title: "Aetherpool",
     description:
-      "Data science project analyzing the correlation between socioeconomic factors and health investments on global life expectancy using regression models, statistical analysis, and interactive visualizations.",
-    tech: ["Python", "Pandas", "Scikit-learn", "Plotly", "Jupyter"],
+      "Aetherpool connects to a running Bitcoin Core node over ZeroMQ and JSON-RPC. It ingests raw transactions and mempool sequence events, parses wire data through zero-copy std::span views, maintains a lock-free dependency DAG of in-flight transactions, and computes Child-Pays-For-Parent (CPFP) package feerates in real time. A read-only REST API exposes mempool statistics and on-demand block templates without blocking the ZMQ ingestion path.",
+    tech: ["C++", "Python", "Shell", "Dockerfile", "Shell"],
     gradient: "from-amber-500/20 to-orange-600/20",
-    icon: "BarChart",
-    github: "https://github.com/sumukhramagiri/Life-Expectancy-and-Socioeconomic-Health-Investments-",
+    icon: "Bitcoin",
+    github: "https://github.com/sumukhSR3/Aetherpool",
   },
   {
-    title: "ML Dashboard",
+    title: "xls20-predictor",
     description:
-      "Real-time machine learning observability dashboard for monitoring model performance, data drift, and inference metrics. Tracks accuracy, latency, and feature distributions across deployed models.",
-    tech: ["React", "Python", "FastAPI", "Prometheus", "Grafana"],
+      "A highly optimized C++20 quantitative trading agent built for the XRP Ledger (XRPL). It monitors live XLS-20 NFT trades via WebSockets, calculates real-time price predictions using the Holt-Winters exponential smoothing model, and provides adaptive volatility bands to generate asynchronous BUY and SELL signals.",
+    tech: ["C++20", "XRP Ledger", "WebSockets", "Holt-Winters", "Trading"],
     gradient: "from-pink-500/20 to-rose-600/20",
-    icon: "LayoutDashboard",
-    github: "https://github.com/sumukhramagiri/dashboard",
+    icon: "TrendingUp",
+    github: "https://github.com/sumukhSR3/xls20-predictor",
   },
   {
     title: "MoviesHub",
@@ -60,6 +60,6 @@ export const projects: Project[] = [
     tech: ["Python", "Scikit-learn", "React", "Node.js", "MongoDB"],
     gradient: "from-indigo-500/20 to-blue-600/20",
     icon: "Film",
-    github: "https://github.com/sumukhramagiri/movieshub",
+    github: "https://github.com/sumukhSR3/movieshub",
   },
 ];
