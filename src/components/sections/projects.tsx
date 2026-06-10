@@ -5,8 +5,8 @@ import {
   Smile,
   Brain,
   Activity,
-  BarChart,
-  LayoutDashboard,
+  Bitcoin,
+  TrendingUp,
   Film,
   ArrowUpRight,
 } from "lucide-react";
@@ -22,8 +22,8 @@ const iconMap: Record<string, React.ElementType> = {
   Smile,
   Brain,
   Activity,
-  BarChart,
-  LayoutDashboard,
+  Bitcoin,
+  TrendingUp,
   Film,
 };
 
