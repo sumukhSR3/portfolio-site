@@ -12,8 +12,8 @@ const contactCards = [
   {
     icon: Mail,
     label: "Email",
-    value: "ramagirisumukh3@gmail.com",
-    href: "mailto:ramagirisumukh3@gmail.com",
+    value: "ramagirisumukh6@gmail.com",
+    href: "mailto:ramagirisumukh6@gmail.com",
     color: "text-emerald-400",
     bg: "bg-emerald-500/10 border-emerald-500/20",
   },
@@ -21,7 +21,7 @@ const contactCards = [
     icon: LinkedinIcon,
     label: "LinkedIn",
     value: "sumukh-ramagiri",
-    href: "https://linkedin.com/in/sumukh-ramagiri-1a70363b3/",
+    href: "https://www.linkedin.com/in/sumukh-r-1b8387392",
     color: "text-blue-400",
     bg: "bg-blue-500/10 border-blue-500/20",
   },
@@ -87,7 +87,7 @@ export function Contact() {
                   </p>
                 </div>
                 <a
-                  href="mailto:ramagirisumukh3@gmail.com"
+                  href="mailto:ramagirisumukh6@gmail.com"
                   className={cn(
                     buttonVariants({ size: "sm" }),
                     "ml-auto bg-emerald-600 hover:bg-emerald-700 text-white shrink-0"

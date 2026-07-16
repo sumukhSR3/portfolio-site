@@ -7,7 +7,7 @@ import { FadeIn } from "@/components/motion/fade-in";
 import { Card, CardContent } from "@/components/ui/card";
 import { InferenceDashboard } from "@/components/ui/inference-dashboard";
 
-import profileImg from "../../../public/images/profile.png";
+import profileImg from "../../../public/images/profile_image.jpeg";
 import awsCertImg from "../../../public/images/aws-certified-machine-learning-engineer-associate.png";
 
 const stats = [

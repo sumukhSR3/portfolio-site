@@ -7,12 +7,12 @@ export interface Social {
 export const socials: Social[] = [
   {
     name: "LinkedIn",
-    url: "https://linkedin.com/in/sumukh-ramagiri-1a70363b3/",
+    url: "https://www.linkedin.com/in/sumukh-r-1b8387392",
     icon: "Linkedin",
   },
   {
     name: "Email",
-    url: "mailto:ramagirisumukh3@gmail.com",
+    url: "mailto:ramagirisumukh6@gmail.com",
     icon: "Mail",
   },
 ];

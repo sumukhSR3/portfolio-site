@@ -116,7 +116,7 @@ export function Navbar() {
         {/* CTA */}
         <div className="hidden md:flex items-center gap-3">
           <a
-            href="mailto:ramagirisumukh3@gmail.com"
+            href="mailto:ramagirisumukh6@gmail.com"
             className="rounded-full border border-primary/40 bg-primary/10 px-4 py-1.5 text-sm font-medium text-primary transition-all hover:bg-primary/20 hover:border-primary/70 hover:shadow-[0_0_16px_oklch(0.72_0.22_290/30%)]"
           >
             Hire me
@@ -176,7 +176,7 @@ export function Navbar() {
                 </motion.a>
               ))}
               <a
-                href="mailto:ramagirisumukh3@gmail.com"
+                href="mailto:ramagirisumukh6@gmail.com"
                 onClick={() => setOpen(false)}
                 className="mt-2 rounded-xl border border-primary/30 bg-primary/10 px-4 py-3 text-sm font-medium text-primary text-center"
               >

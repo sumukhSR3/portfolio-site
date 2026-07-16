@@ -187,7 +187,7 @@ export function Hero() {
             </MagneticButton>
             <MagneticButton intensity={0.3}>
               <a
-                href="https://linkedin.com/in/sumukh-ramagiri-1a70363b3/"
+                href="https://www.linkedin.com/in/sumukh-r-1b8387392"
                 target="_blank"
                 rel="noopener noreferrer"
                 className={cn(buttonVariants({ variant: "outline", size: "lg" }), "border-white/20 hover:border-emerald-500/50")}
@@ -196,10 +196,10 @@ export function Hero() {
               </a>
             </MagneticButton>
             <a
-              href="mailto:ramagirisumukh3@gmail.com"
+              href="mailto:ramagirisumukh6@gmail.com"
               className={cn(buttonVariants({ variant: "ghost", size: "lg" }), "text-muted-foreground hover:text-foreground")}
             >
-              ramagirisumukh3@gmail.com
+              ramagirisumukh6@gmail.com
             </a>
           </motion.div>
         </div>

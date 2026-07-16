@@ -44,7 +44,7 @@ export function Footer() {
           {/* Right — socials */}
           <div className="flex items-center gap-4">
             <a
-              href="https://linkedin.com/in/sumukh-ramagiri-1a70363b3/"
+              href="https://www.linkedin.com/in/sumukh-r-1b8387392"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="LinkedIn"
